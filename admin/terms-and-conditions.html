@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms and Conditions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 50px;
+        }
+        .container {
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .terms-box {
+            height: 150px;
+            overflow-y: scroll;
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Terms and Conditions</h2>
+        <div class="terms-box">
+            <p>Welcome to our website. These terms and conditions outline the rules and regulations for the use of our site.</p>
+            <p>By accessing this website, we assume you accept these terms and conditions in full. Do not continue to use the website if you do not accept all of the terms and conditions stated on this page.</p>
+            <p>1. The content on this website is for general information purposes only.</p>
+            <p>2. You agree not to misuse the website or its services.</p>
+            <p>3. Unauthorized use of this website may give rise to a claim for damages.</p>
+            <p>4. The website may include links to other websites, which are provided for your convenience.</p>
+            <p>5. Your use of this website and any dispute arising out of such use is subject to the laws of the applicable jurisdiction.</p>
+        </div>
+        <form>
+            <input type="checkbox" id="agree" onclick="toggleButton()">
+            <label for="agree"> I agree to the Terms and Conditions</label>
+            <br><br>
+            <button type="submit" id="submitBtn" disabled>Submit</button>
+        </form>
+    </div>
+
+    <script>
+        function toggleButton() {
+            document.getElementById('submitBtn').disabled = 
+                !document.getElementById('agree').checked;
+        }
+    </script>
+</body>
+</html>
